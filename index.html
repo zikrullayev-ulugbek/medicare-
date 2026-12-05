@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediCare — Sifatli tibbiy yordam</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231769e8'/%3E%3Cpath d='M14 7h4v7h7v4h-7v7h-4v-7H7v-4h7z' fill='white'/%3E%3C/svg%3E">
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Asosiy CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header">
+    <a href="index.html" class="logo" aria-label="MediCare — bosh sahifa">
+      <div class="logo-icon">+</div>
+      <span>MediCare</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-label="Menyuni ochish" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    <nav class="main-navigation" id="mainNav">
+      <ul class="nav-links">
+        <li><a href="#services">Xizmatlar</a></li>
+        <li><a href="doctors.html">Shifokorlar</a></li>
+        <li><a href="about.html">Biz haqimizda</a></li>
+        <li><a href="articles.html">Salomatlik</a></li>
+        <li><a href="contact.html">Aloqa</a></li>
+        <li class="nav-auth"><button type="button" class="btn-primary auth-open" data-auth="register">Ro‘yxatdan o‘tish</button></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <a href="tel:+998712001010" class="phone-number">
+        <svg viewBox="0 0 24 24">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+        </svg>
+        +998 71 200 10 10
+      </a>
+      <button type="button" class="btn-secondary auth-open" data-auth="login">Kirish</button><button type="button" class="btn-primary auth-open" data-auth="register">Ro‘yxatdan o‘tish</button>
+    </div>
+  </header>
+
+  <main>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Sog‘lig‘ingiz — bizning ustuvor vazifamiz
+      </div>
+
+      <h1 class="hero-title">
+        Sifatli tibbiy yordam — <span class="text-blue">bir qadam</span> yaqin
+      </h1>
+
+      <p class="hero-description">
+        Tajribali shifokorlarni toping, xizmatlarni solishtiring va o‘zingizga qulay vaqtda onlayn qabulga yoziling.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#search" class="btn-primary">
+          Shifokor topish
+          <span>&rarr;</span>
+        </a>
+        <a href="#services" class="btn-secondary">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+          </svg>
+          Xizmatlarni ko‘rish
+        </a>
+      </div>
+
+      <div class="hero-features">
+        <div class="hero-feature-item">
+          <span class="check-icon">&#10003;</span>
+          150+ mutaxassis
+        </div>
+        <div class="hero-feature-item">
+          <span class="check-icon">&#10003;</span>
+          24/7 yordam
+        </div>
+        <div class="hero-feature-item">
+          <span class="check-icon">&#10003;</span>
+          Ishonchli xizmat
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-image-wrapper">
+      <div class="hero-image-container">
+        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1000&q=85" alt="Shifokor" fetchpriority="high">
+      </div>
+
+      <div class="rating-card">
+        <div class="star-rating">
+          <span class="star-icon">&#9733;</span>
+          4.9
+        </div>
+        <span class="rating-subtitle">2 500+ fikr</span>
+      </div>
+
+      <div class="stats-card">
+        <div class="calendar-icon-bg">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+            <line x1="16" y1="2" x2="16" y2="6"></line>
+            <line x1="8" y1="2" x2="8" y2="6"></line>
+            <line x1="3" y1="10" x2="21" y2="10"></line>
+          </svg>
+        </div>
+        <div class="stats-info">
+          <span class="stats-title">Bugungi qabullar</span>
+          <span class="stats-value">128 ta muvaffaqiyatli</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search Form -->
+  <form class="search-container" id="search" aria-label="Shifokor qidirish">
+    <div class="form-group">
+      <label class="form-label" for="specialty">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        Mutaxassislik
+      </label>
+      <div class="select-wrapper">
+        <select id="specialty" name="specialty" class="form-control" required>
+          <option value="" disabled selected>Yo‘nalishni tanlang</option>
+          <option value="terapevt">Terapevt</option>
+          <option value="kardiolog">Kardiolog</option>
+          <option value="nevrolog">Nevrolog</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="region">
+        <i class="fa-solid fa-location-dot"></i>
+        Hudud
+      </label>
+      <div class="select-wrapper">
+        <select id="region" name="region" class="form-control">
+          <option value="" disabled selected>Shaharni tanlang</option>
+          <option value="Toshkent">Toshkent</option>
+          <option value="Samarqand">Samarqand</option>
+          <option value="Buxoro">Buxoro</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="appointment-date">
+        <i class="fa-regular fa-calendar"></i>
+        Qabul sanasi
+      </label>
+      <input type="date" id="appointment-date" name="date" class="form-control">
+    </div>
+
+    <button type="submit" class="btn-search">
+      Izlash <i class="fa-solid fa-magnifying-glass"></i>
+    </button>
+  </form>
+
+  <!-- Services Section -->
+  <section id="services" class="services-section">
+    <div class="services-header">
+      <div class="header-left">
+        <span class="section-subtitle">TIBBIY XIZMATLAR</span>
+        <h2 class="section-title">Siz uchun kerakli yordam</h2>
+      </div>
+      <div class="header-right">
+        <p class="section-description">
+          Eng ko‘p talab qilinadigan tibbiy yo‘nalishlar bo‘yicha tajribali mutaxassislar xizmatidan foydalaning.
+        </p>
+      </div>
+    </div>
+
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon-wrapper icon-blue">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z"></path>
+            <path d="M3.5 12h6l2-3 2 6 2-3h5"></path>
+          </svg>
+        </div>
+        <h3 class="card-title">Kardiologiya</h3>
+        <p class="card-text">Yurak va qon-tomir kasalliklarini aniqlash hamda davolash.</p>
+        <a href="doctors.html?specialty=kardiolog" class="card-link">Batafsil <span>&rarr;</span></a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-wrapper icon-green">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2C8 2 6 5 6 8c0 3 1 6 2 9 1 2 2 5 4 5s3-3 4-5c1-3 2-6 2-9 0-3-2-6-6-6z"></path>
+          </svg>
+        </div>
+        <h3 class="card-title">Stomatologiya</h3>
+        <p class="card-text">Sog‘lom va chiroyli tabassum uchun zamonaviy muolajalar.</p>
+        <a href="contact.html?doctor=Stomatolog" class="card-link">Batafsil <span>&rarr;</span></a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-wrapper icon-purple">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a5 5 0 0 1 5 5c0 2-1 3.5-2.5 4.5a5 5 0 0 1 2.5 8.5H7a5 5 0 0 1 2.5-8.5C8 10.5 7 9 7 7a5 5 0 0 1 5-5z"></path>
+          </svg>
+        </div>
+        <h3 class="card-title">Nevrologiya</h3>
+        <p class="card-text">Asab tizimi kasalliklari bo‘yicha aniq tashxis va yordam.</p>
+        <a href="doctors.html?specialty=nevrolog" class="card-link">Batafsil <span>&rarr;</span></a>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon-wrapper icon-yellow">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </div>
+        <h3 class="card-title">Oilaviy shifokor</h3>
+        <p class="card-text">Butun oilangiz salomatligi uchun doimiy tibbiy nazorat.</p>
+        <a href="doctors.html?specialty=terapevt" class="card-link">Batafsil <span>&rarr;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Medicare Section -->
+  <section id="about" class="medicare-section">
+    <div class="medicare-container">
+      <div class="medicare-image-wrapper">
+        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1000&q=85" alt="Shifokor" class="doctor-img" loading="lazy">
+        <div class="stat-card">
+          <div class="stat-info">
+            <h3>15 000+</h3>
+            <p>mamnun bemorlar</p>
+          </div>
+          <div class="check-badge">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12"></polyline>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="content-wrapper">
+        <span class="sub-title">NEGA AYNAN MEDICARE?</span>
+        <h2 class="main-title">Salomatligingiz uchun ishonchli hamkor</h2>
+        <p class="medicare-description">
+          Biz ilg‘or texnologiyalar, malakali mutaxassislar va bemorga e’tiborli yondashuvni birlashtiramiz.
+        </p>
+
+        <div class="features-grid">
+          <div class="medicare-feature-item">
+            <div class="feature-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Malakali mutaxassislar</h4>
+              <p>Har bir shifokor chuqur tajriba va yuqori malakaga ega.</p>
+            </div>
+          </div>
+
+          <div class="medicare-feature-item">
+            <div class="feature-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Zamonaviy uskunalar</h4>
+              <p>Aniq tashxis uchun eng so‘nggi tibbiy texnologiyalar.</p>
+            </div>
+          </div>
+
+          <div class="medicare-feature-item">
+            <div class="feature-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Qulay onlayn yozilish</h4>
+              <p>Navbatsiz, o‘zingizga qulay vaqtni bir necha bosishda tanlang.</p>
+            </div>
+          </div>
+
+          <div class="medicare-feature-item">
+            <div class="feature-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </div>
+            <div class="feature-text">
+              <h4>Xavfsiz va shaffof</h4>
+              <p>Ma’lumotlaringiz himoyalangan, narxlar doimo aniq.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Doctors Section -->
+  <section id="doctors" class="doctors-section">
+    <div class="doctors-header">
+      <h2>Tajribali shifokorlar</h2>
+      <a href="doctors.html" class="see-all">Barcha shifokorlar <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="doctors-grid">
+      <div class="doctor-card">
+        <div class="doctor-image-container">
+          <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=1000&q=85" alt="Dilnoza Karimova" loading="lazy">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i> 4.9
+          </div>
+        </div>
+        <div class="doctor-card-content">
+          <span class="specialty">Kardiolog</span>
+          <h3 class="name">Dilnoza Karimova</h3>
+          <div class="doctor-card-footer">
+            <span class="experience"><i class="fa-regular fa-clock"></i> 12 yil tajriba</span>
+            <a href="contact.html?doctor=Dilnoza%20Karimova%20(Kardiolog)" class="book-btn">Yozilish <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="doctor-card">
+        <div class="doctor-image-container">
+          <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=800&q=85" alt="Malika Rasulova" loading="lazy">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i> 4.8
+          </div>
+        </div>
+        <div class="doctor-card-content">
+          <span class="specialty">Oilaviy shifokor</span>
+          <h3 class="name">Malika Rasulova</h3>
+          <div class="doctor-card-footer">
+            <span class="experience"><i class="fa-regular fa-clock"></i> 9 yil tajriba</span>
+            <a href="contact.html?doctor=Malika%20Rasulova%20(Oilaviy shifokor)" class="book-btn">Yozilish <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="doctor-card">
+        <div class="doctor-image-container">
+          <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=800&q=85" alt="Aziza Hamidova" loading="lazy">
+          <div class="rating">
+            <i class="fa-solid fa-star"></i> 5.0
+          </div>
+        </div>
+        <div class="doctor-card-content">
+          <span class="specialty">Nevrolog</span>
+          <h3 class="name">Aziza Hamidova</h3>
+          <div class="doctor-card-footer">
+            <span class="experience"><i class="fa-regular fa-clock"></i> 11 yil tajriba</span>
+            <a href="contact.html?doctor=Aziza%20Hamidova%20(Nevrolog)" class="book-btn">Yozilish <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="stats-container">
+      <div class="stat-item">
+        <h2 class="stat-number">150+</h2>
+        <p class="stat-label">Malakali shifokor</p>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="stat-number">25+</h2>
+        <p class="stat-label">Tibbiy yo‘nalish</p>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="stat-number">15 000+</h2>
+        <p class="stat-label">Mamnun bemor</p>
+      </div>
+
+      <div class="stat-item">
+        <h2 class="stat-number">8 yil</h2>
+        <p class="stat-label">Ishonchli tajriba</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Articles Section -->
+  <section id="articles" class="articles-section">
+    <div class="articles-header">
+      <div>
+        <span class="section-subtitle">FOYDALI MA’LUMOTLAR</span>
+        <h2 class="section-title">Salomatlik haqida</h2>
+      </div>
+      <a href="articles.html" class="see-all">Barcha maqolalar <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+
+    <div class="cards-grid">
+      <div class="article-card">
+        <div class="card-banner bg-blue">
+          <div class="article-icon-box">
+            <i class="fa-solid fa-heart-pulse text-blue"></i>
+          </div>
+        </div>
+        <div class="article-card-content">
+          <div class="card-meta">
+            <span class="category text-blue">Kardiologiya</span>
+            <span class="read-time">6 daqiqa o‘qish</span>
+          </div>
+          <h3 class="article-card-title">Yurak salomatligini asrash uchun 7 oddiy odat</h3>
+          <a href="articles.html" class="read-more">O‘qish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <div class="card-banner bg-purple">
+          <div class="article-icon-box">
+            <i class="fa-solid fa-brain text-purple"></i>
+          </div>
+        </div>
+        <div class="article-card-content">
+          <div class="card-meta">
+            <span class="category text-purple">Sog‘lom turmush</span>
+            <span class="read-time">4 daqiqa o‘qish</span>
+          </div>
+          <h3 class="article-card-title">Sifatli uyqu immunitetga qanday ta’sir qiladi?</h3>
+          <a href="articles.html" class="read-more">O‘qish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+
+      <div class="article-card">
+        <div class="card-banner bg-green">
+          <div class="article-icon-box">
+            <i class="fa-solid fa-user-group text-green"></i>
+          </div>
+        </div>
+        <div class="article-card-content">
+          <div class="card-meta">
+            <span class="category text-green">Pediatriya</span>
+            <span class="read-time">5 daqiqa o‘qish</span>
+          </div>
+          <h3 class="article-card-title">Bolalar uchun mavsumiy vitaminlar bo‘yicha yo‘riqnoma</h3>
+          <a href="articles.html" class="read-more">O‘qish <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <div class="banner">
+    <span class="banner-badge">BUGUNOQ BOSHLANG</span>
+    <h2 class="banner-title">Sog‘lig‘ingizni ertaga qoldirmang</h2>
+    <p class="banner-subtitle">Mutaxassis tanlang va bir necha daqiqada qabulga yoziling.</p>
+    <a href="contact.html" class="btn">
+      Qabulga yozilish
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="5" y1="12" x2="19" y2="12"></line>
+        <polyline points="12 5 19 12 12 19"></polyline>
+      </svg>
+    </a>
+  </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col brand-col">
+        <a href="index.html" class="footer-logo">
+          <div class="footer-logo-icon">+</div>
+          <span class="logo-text">MediCare</span>
+        </a>
+        <p class="footer-description">
+          O‘zbekiston bo‘ylab sifatli va qulay tibbiy xizmatlarni birlashtirgan zamonaviy platforma.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="col-title">Platforma</h3>
+        <ul class="footer-links">
+          <li><a href="#services">Xizmatlar</a></li>
+          <li><a href="#doctors">Shifokorlar</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#articles">Maqolalar</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="col-title">Yordam</h3>
+        <ul class="footer-links">
+          <li><a href="contact.html">Qabulga yozilish</a></li>
+          <li><a href="#">Ko‘p so‘raladigan savollar</a></li>
+          <li><a href="#">Maxfiylik siyosati</a></li>
+          <li><a href="#">Foydalanish shartlari</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="col-title">Bog‘lanish</h3>
+        <ul class="contact-list">
+          <li>
+            <i class="fa-solid fa-phone"></i>
+            <a href="tel:+998712001010">+998 71 200 10 10</a>
+          </li>
+          <li>
+            <i class="fa-regular fa-envelope"></i>
+            <a href="mailto:salom@medicare.uz">salom@medicare.uz</a>
+          </li>
+          <li>
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Toshkent shahri, Amir Temur ko‘chasi, 108</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="copyright">© 2026 MediCare. Barcha huquqlar himoyalangan.</p>
+      <p class="work-hours">Dushanba–Shanba: 08:00–20:00</p>
+    </div>
+  </footer>
+
+
+<div class="auth-overlay" id="authOverlay" aria-hidden="true">
+  <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="auth-close" type="button" aria-label="Yopish">&times;</button>
+    <div class="auth-mark">✚</div>
+    <p class="auth-kicker">MEDICARE HISOBI</p>
+    <h2 id="authTitle">Xush kelibsiz!</h2>
+    <p class="auth-desc">Davom etish uchun hisobingizga kiring yoki ro‘yxatdan o‘ting.</p>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-tab="login">Kirish</button>
+      <button type="button" class="auth-tab" data-tab="register">Ro‘yxatdan o‘tish</button>
+    </div>
+    <form id="loginForm" class="auth-form">
+      <label>Email manzil<input type="email" name="email" placeholder="example@mail.com" required></label>
+      <label>Parol<input type="password" name="password" placeholder="Parolingiz" minlength="6" required></label>
+      <button class="auth-submit" type="submit">Kirish <span>→</span></button>
+      <p class="auth-feedback" aria-live="polite"></p>
+    </form>
+    <form id="registerForm" class="auth-form" hidden>
+      <label>To‘liq ism<input type="text" name="name" placeholder="Ism Familiya" required></label>
+      <label>Email manzil<input type="email" name="email" placeholder="example@mail.com" required></label>
+      <label>Parol<input type="password" name="password" placeholder="Kamida 6 ta belgi" minlength="6" required></label>
+      <button class="auth-submit" type="submit">Hisob yaratish <span>→</span></button>
+      <p class="auth-feedback" aria-live="polite"></p>
+    </form>
+    <p class="auth-note">Demo interfeys: haqiqiy akkaunt uchun server/backend kerak bo‘ladi.</p>
+  </div>
+</div>
+<script src="site.js" defer></script>
+<script src="auth.js" defer></script>
+</body>
+</html>

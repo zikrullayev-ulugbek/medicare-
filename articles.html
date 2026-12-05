@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salomatlik | MediCare</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231769e8'/%3E%3Cpath d='M14 7h4v7h7v4h-7v7h-4v-7H7v-4h7z' fill='white'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+<nav class="navbar navbar-expand-lg py-2">
+<div class="container-fluid px-3 px-lg-4">
+<a href="index.html" class="d-flex align-items-center gap-2 text-decoration-none" aria-label="MediCare — bosh sahifa">
+<span class="brand-mark">+</span><span class="brand-name">MediCare</span>
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Menyuni ochish">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav mx-auto gap-lg-2">
+<li><a class="nav-link" href="index.html#services">Xizmatlar</a></li>
+<li><a class="nav-link" href="doctors.html">Shifokorlar</a></li>
+<li><a class="nav-link" href="about.html">Biz haqimizda</a></li>
+<li><a class="nav-link active" href="articles.html">Salomatlik</a></li>
+<li><a class="nav-link" href="contact.html">Aloqa</a></li>
+</ul>
+<div class="d-flex flex-column flex-lg-row gap-3">
+<a href="tel:+998712001010" class="phone-link">☎ +998 71 200 10 10</a>
+<button type="button" class="btn btn-outline-primary auth-open" data-auth="login">Kirish</button><button type="button" class="btn appointment-btn auth-open" data-auth="register">Ro‘yxatdan o‘tish</button>
+</div>
+</div>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="hero text-center">
+<div class="container">
+<span class="eyebrow">FOYDALI MA’LUMOTLAR</span>
+<h1 class="mt-3">Salomatlik va maslahatlar</h1>
+<p class="mx-auto mt-3">Sog‘lom turmush tarzi va kundalik salomatlik haqida foydali maqolalar.</p>
+</div>
+</section>
+
+<section class="container py-5">
+<div class="row g-4">
+
+<div class="col-md-6 col-lg-4">
+<div class="soft-card p-4"><img class="article-photo" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85" alt="Sog‘lom odatlar va tabiat" loading="lazy">
+<div class="icon-box mb-3"><i class="fa-solid fa-glass-water"></i></div>
+<span class="eyebrow">SOG‘LOM ODATLAR</span>
+<h3 class="h5 fw-bold mt-2">Suv ichishning ahamiyati</h3>
+<p class="text-secondary">Kun davomida yetarli miqdorda suv ichish organizm faoliyati uchun muhim.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="soft-card p-4">
+<img class="article-photo" src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=900&q=85" alt="Suvdagi jismoniy faollik" loading="lazy">
+<div class="icon-box mb-3"><i class="fa-solid fa-person-walking"></i></div>
+<span class="eyebrow">FAOL HAYOT</span>
+<h3 class="h5 fw-bold mt-2">Jismoniy faollik</h3>
+<p class="text-secondary">Muntazam harakat va yurish sog‘lom turmush tarzining muhim qismidir.</p>
+</div>
+</div>
+
+<div class="col-md-6 col-lg-4">
+<div class="soft-card p-4">
+<img class="article-photo" src="https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=900&q=85" alt="Sog‘lom ovqatlanish" loading="lazy">
+<div class="icon-box mb-3"><i class="fa-solid fa-moon"></i></div>
+<span class="eyebrow">DAM OLISH</span>
+<h3 class="h5 fw-bold mt-2">Uyqu tartibi</h3>
+<p class="text-secondary">Yetarli va muntazam uyqu umumiy farovonlikka yordam beradi.</p>
+</div>
+</div>
+
+</div>
+<p class="small text-secondary mt-4 text-center">
+Maqolalar umumiy ma’lumot uchun. Tibbiy muammo bo‘lsa, shifokor bilan maslahatlashing.
+</p>
+</section>
+</main>
+
+<footer class="site-footer py-4 mt-5">
+<div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+<strong>✚ MediCare</strong>
+<small>© 2026 MediCare. Barcha huquqlar himoyalangan.</small>
+<a href="tel:+998712001010">+998 71 200 10 10</a>
+</div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<div class="auth-overlay" id="authOverlay" aria-hidden="true">
+  <div class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <button class="auth-close" type="button" aria-label="Yopish">&times;</button>
+    <div class="auth-mark">✚</div>
+    <p class="auth-kicker">MEDICARE HISOBI</p>
+    <h2 id="authTitle">Xush kelibsiz!</h2>
+    <p class="auth-desc">Davom etish uchun hisobingizga kiring yoki ro‘yxatdan o‘ting.</p>
+    <div class="auth-tabs">
+      <button type="button" class="auth-tab active" data-tab="login">Kirish</button>
+      <button type="button" class="auth-tab" data-tab="register">Ro‘yxatdan o‘tish</button>
+    </div>
+    <form id="loginForm" class="auth-form">
+      <label>Email manzil<input type="email" name="email" placeholder="example@mail.com" required></label>
+      <label>Parol<input type="password" name="password" placeholder="Parolingiz" minlength="6" required></label>
+      <button class="auth-submit" type="submit">Kirish <span>→</span></button>
+      <p class="auth-feedback" aria-live="polite"></p>
+    </form>
+    <form id="registerForm" class="auth-form" hidden>
+      <label>To‘liq ism<input type="text" name="name" placeholder="Ism Familiya" required></label>
+      <label>Email manzil<input type="email" name="email" placeholder="example@mail.com" required></label>
+      <label>Parol<input type="password" name="password" placeholder="Kamida 6 ta belgi" minlength="6" required></label>
+      <button class="auth-submit" type="submit">Hisob yaratish <span>→</span></button>
+      <p class="auth-feedback" aria-live="polite"></p>
+    </form>
+    <p class="auth-note">Demo interfeys: haqiqiy akkaunt uchun server/backend kerak bo‘ladi.</p>
+  </div>
+</div>
+<script src="site.js" defer></script>
+<script src="auth.js" defer></script>
+</body>
+</html>
